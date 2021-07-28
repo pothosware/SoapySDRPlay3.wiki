@@ -106,8 +106,9 @@ Troubleshooting
 In case your SDRPlay dongle is connect but you still get ::
 
   Probe device driver=sdrplay
-  Error probing device: no sdrplay device found
+  Error probing device: no available RSP devices found
 
+(please note that the message above will be also displayed if all the connected RSP devices are used by other SDR applications and hence not available)
 
 Look at `dmesg` to see if your system has loaded device drivers for the SDR module. They are incompatible with the binary-only driver. Relevant output: ::
 
