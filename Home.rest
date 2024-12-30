@@ -20,7 +20,7 @@ Pre-built installers for various systems are available through the Pothos SDR en
 Dependencies
 ^^^^^^^^^^^^^^^^^^^^^^^
 
-* Get SDR Play driver binaries from: http://sdrplay.com/
+* Download and install SDRplay API from: https://www.sdrplay.com/api/
 * Install SoapySDR: https://github.com/pothosware/SoapySDR/wiki
 
 ^^^^^^^^^^^^^^^^^^^^^^^
